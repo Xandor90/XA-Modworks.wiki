@@ -38,6 +38,6 @@ Press **B** to toggle your minimap. The compass and minimap display available ma
 
 Staff with marker permissions can add, edit or remove server markers from the Admin Centre. Common uses include traders, events, safe areas and points of interest.
 
-For markers that follow spawned items, see [Automatic markers](Automatic-Markers).
+For markers that follow spawned items, see [Automatic markers](Groups-Automatic-Markers).
 
 XA Groups can display supported external zone information (including the Ninjins PvP/PvE integration when installed). Displaying a PvP or PvE area does not itself enforce combat rules. Use the appropriate zone mod to enforce those rules.

@@ -44,4 +44,4 @@ Team membership does not create a separate group: you are still a member of the 
 - 12 team markers
 - 10 personal markers
 
-These are defaults, not fixed limits. Server owners can change them in [Config.json](Server-Configuration#group-and-team-settings).
+These are defaults, not fixed limits. Server owners can change them in [Config.json](Groups-Server-Configuration#group-and-team-settings).

@@ -82,4 +82,6 @@ A role with only `xa.moderator.access` is not automatically a Groups administrat
 
 The interface only displays controls available to the connected staff member. Server-side checks still apply to every protected action.
 
-For chat moderation, see [Chat and moderation](Chat-and-Moderation#muting-a-player).
+For chat moderation, see [Chat and moderation](Groups-Chat-and-Moderation#muting-a-player).
+
+**Related:** [XA Core roles and permission examples](Core-Admins-and-Permissions)

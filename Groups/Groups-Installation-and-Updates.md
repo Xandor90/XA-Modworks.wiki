@@ -31,4 +31,6 @@ The Groups configuration is stored in `$profile:XAGroups`. Core uses `$profile:X
 - Keep your existing configuration and group data. Do not delete the folder to generate new settings unless you intend to reset them.
 - Restart, check the script logs and test the main features before reopening the server.
 
-See [Server configuration](Server-Configuration) for files to keep, and [Troubleshooting](Troubleshooting) if the server fails to start.
+See [Server configuration](Groups-Server-Configuration) for files to keep, and [Troubleshooting](Groups-Troubleshooting) if the server fails to start.
+
+**Related:** [XA Core installation](Core-Installation)
