@@ -8,7 +8,7 @@ Fast travel allows an existing character to travel between enabled public spawn 
 2. Position the board with the placement preview. Scroll to rotate and hold left mouse to confirm a valid placement; cancel with Esc.
 3. Verify that the board is saved and returns after server restart.
 
-The board is persisted in `FastTravel.json`. The admin board manager can list and delete saved boards in the documented V2 build. Back up the file before direct edits.
+The board is persisted in `FastTravel.json`. The admin board manager can list and delete saved boards in V2. Back up the file before direct edits.
 
 ## Using a board (player)
 

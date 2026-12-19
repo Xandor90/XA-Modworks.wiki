@@ -45,7 +45,7 @@
 | maxTransaction | Maximum amount of one transaction |
 | interactionDistance | Maximum ATM interaction range in metres |
 | startingMoney | Initial personal balance, granted once on account creation |
-| groupAccountsEnabled | Enables the verified group-account feature |
+| groupAccountsEnabled | Enables group bank accounts |
 | playerTransfersEnabled | Enables personal bank-to-bank transfers |
 | atms | List of registered ATM placements |
 
@@ -72,7 +72,7 @@ Add one object per ATM to the existing atms array:
 }
 ```
 
-These are illustrative coordinates only; replace them with a verified location and orientation on your map. Do not replace your existing ATM entries when adding one.
+Replace the example coordinates and rotation with your own ATM location. Keep any existing ATM entries.
 
 Older files may use `orientation` instead of `rotation`. A nonzero rotation takes precedence; a zero rotation with a legacy orientation can still use the legacy value. Remove the legacy field if you specifically want zero rotation.
 

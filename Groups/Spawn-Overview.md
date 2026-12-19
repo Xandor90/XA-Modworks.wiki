@@ -2,7 +2,7 @@
 
 XA Spawn Select provides a one-time spawn chooser after death, configurable public spawn points, owner-specific sleeping bags and fast travel boards.
 
-**Documentation baseline:** v2.0.12 source (sleeping-bag safe-position hotfix). The source is not proof of a tested or published build.
+**Documentation version:** XA Spawn Select V2.0.12.
 
 - [Installation](Spawn-Installation)
 - [Spawn configuration](Spawn-Configuration)

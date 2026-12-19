@@ -39,7 +39,7 @@ Files are created when their category is written. Each uses the date in its file
 | `Killfeed_2026-12-19.log` | Detected player deaths when death logging is enabled |
 | `Errors_2026-12-19.log` | Configuration and internal Core errors |
 
-Example log lines (illustrative):
+Example log entries:
 
 ```text
 2026-12-19 18:00:00 [Core] START admins=ready currencies=ready
@@ -61,6 +61,6 @@ You can keep death logs without showing the on-screen killfeed by leaving `enabl
 
 ## Maintenance
 
-Logs append to a new date-specific filename when the date changes. Core does not implement a retention or automatic deletion policy in this source. Archive or remove old logs periodically according to your server policy. Restrict access to logs containing player names and identifiers.
+Logs append to a new date-specific filename when the date changes. Core does not automatically delete or archive older logs. Archive or remove old logs periodically according to your server policy. Restrict access to logs containing player names and identifiers.
 
 If the logs are missing, confirm the active profile path, server start-up, feature switch and filesystem write access. Failed log writes are reported in the script log. An action checked through `Authorize` fails if Core cannot write its audit record.

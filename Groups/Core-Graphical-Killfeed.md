@@ -63,7 +63,7 @@ The mod clamps out-of-range duration/row values in memory rather than rewriting 
 | Creatures | Infected, animals |
 | Unknown | Unknown cause if the game does not supply enough attribution |
 
-On-screen examples (illustrative text descriptions, not screenshots):
+## Example killfeed messages
 
 ```text
 [XA] Alex       [weapon model]     [ABC] Jordan
@@ -79,7 +79,7 @@ Group tags require [compatible XA Groups integration](Core-XA-Groups-Integration
 
 Core checks the damage source and recent matching hit information rather than simply guessing from the attacker's current weapon. Eligible item classnames are rendered through DayZ's native item preview on the client. If the item cannot be displayed, Core uses an available cause graphic or text fallback. Modded weapons must be present on clients.
 
-The source includes runtime detection of DayZ AI and Expansion AI without compiling directly against optional Expansion AI classes. AI names and source attribution depend on what the installed AI mod provides. A trap owner, disconnected attacker, modded damage effect or delayed death is not always identifiable. The corresponding entry may show the cause rather than a killer; these are not guaranteed forensic records.
+XA Core detects DayZ AI and Expansion AI at runtime without compiling directly against optional Expansion AI classes. AI names and source attribution depend on what the installed AI mod provides. A trap owner, disconnected attacker, modded damage effect or delayed death is not always identifiable. If the attacker cannot be identified, the feed shows the available cause.
 
 ## Recommended presets
 

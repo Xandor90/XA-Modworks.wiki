@@ -30,4 +30,4 @@ XA Core (DAYZ-XAMODS-CORE) is the shared framework behind the XA DayZ mods. It g
 
 XA Core does not require XA Groups to run. Other XA mods can use Core as a dependency.
 
-> **Documentation version:** This guide was prepared against the saved XA Core V1.3.9 source draft, including the notification changes from V1.3.7–V1.3.9. Older Workshop builds may not include every documented feature. Check your installed version; the draft is not represented here as a tested or published release.
+**Documentation version:** XA Core V1.3.9. Settings and features may differ in older versions.

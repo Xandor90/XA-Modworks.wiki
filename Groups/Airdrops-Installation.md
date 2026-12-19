@@ -16,6 +16,6 @@ XA Airdrops supports timed supply drops, custom loot tables, infected guards, si
 
 Existing configuration files are not overwritten on startup. Back them up before making changes and restart the server or use the reload command.
 
-For the v0.2.26 draft, use XA Core v1.3.9 or a compatible newer build and XA Groups Draft 51 or a compatible newer build. Keep the matching mod versions on both the server and clients.
+For XA Airdrops V0.2.26, use XA Core V1.3.9 and XA Groups V2.1.5 (build 51 or later), or compatible newer versions. Keep server and client mods up to date together.
 
 **Related:** [XA Core installation](Core-Installation) · [XA Groups installation](Groups-Installation-and-Updates)

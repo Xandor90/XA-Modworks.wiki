@@ -2,7 +2,7 @@
 
 XA Banking provides in-game personal and group bank accounts, ATM interaction, physical item-based currency and player transfers.
 
-**Documentation baseline:** v0.2.11 source. The direct Group API baseline in the supplied package is XA Groups 2.1.0; check compatibility with your installed newer Groups and Core versions.
+**Documentation version:** XA Banking V0.2.11. Designed for XA Groups V2.1.0; check compatibility when using newer versions.
 
 - [Installation](Banking-Installation)
 - [Banking configuration and ATMs](Banking-Configuration)

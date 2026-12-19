@@ -1,13 +1,13 @@
 # XA Banking — Installation
 
 1. Install XA Groups and its required XA Core build, then install XA Banking on clients and server.
-2. The v0.2.11 banking addon requires XAGroups and XABankMoney. The source package includes both Banking and BankMoney addon directories; their PBOs must be packaged correctly and signed if building from source.
+2. Make sure both XABanking and XABankMoney are loaded, along with XA Groups.
 3. Install supplied public keys on the dedicated server. Load the mod via `-mod`, not only `-serverMod`. Use the same versions on the clients and server.
 4. Start once to generate the configuration and then stop the server.
 5. Configure ATM positions before opening the server to players.
 6. Test deposit, withdrawal, transfer and persistence with disposable player accounts.
 
-Check for other mods defining the same MoneyRuble item classnames before running the included currency addon. Asset redistribution permissions are not established by this guide.
+Check for other mods using the same MoneyRuble classnames before installing the currency addon.
 
 ## Location
 

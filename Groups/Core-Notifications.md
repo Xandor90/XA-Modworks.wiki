@@ -24,7 +24,7 @@ The unified notification system in newer XA Core builds gives compatible XA modu
 | vanillaReplacement | true | Routes supported shared DayZ/CF/Expansion popups into XA cards |
 | durationSeconds | 4 | Card duration in seconds; runtime range 2–10 |
 
-This file deliberately has no `version` field in the current schema. Settings are loaded on server startup and sent to clients for the session.
+No `version` field is required. Settings are loaded on server startup and sent to clients for the session.
 
 ## Disable vanilla replacement only
 
@@ -47,8 +47,6 @@ On first startup, if the Core file does not exist, Core attempts to load the old
 - Cards can be queued while the layout initialises or menus are open. Body text is limited to five wrapped lines. The layout retries and uses an XA panel fallback for missing textures.
 - While shared replacement is enabled, a failed XA layout does not automatically bring back the original popup renderer. A persistent asset problem can therefore mean no visible popup until fixed.
 
-For V1.3.8+ source builds, remove the obsolete optional Expansion notification PBO and use matching client/server Core builds. The exact CF/Expansion/COT combination should be tested on a staging server.
+From V1.3.8 onward, remove the old optional Expansion notification PBO and use matching XA Core versions on the server and clients. Test notification compatibility before updating a live server.
 
-**Related:** [Developer API](Core-Developer-API) · [Troubleshooting](Core-Troubleshooting)
-
-**Related:** [XA Airdrops settings](Airdrops-General-Settings) and [XA Groups player settings](Groups-Player-Settings)
+**Related:** [Developer API](Core-Developer-API) · [Troubleshooting](Core-Troubleshooting) · [XA Airdrops settings](Airdrops-General-Settings) · [XA Groups player settings](Groups-Player-Settings)

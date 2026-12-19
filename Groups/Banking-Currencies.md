@@ -4,7 +4,7 @@ Banking uses a registry of physical note/bundle classnames and their values for 
 
 The `useCoreCurrencies` setting prefers the shared Core file, and `includeBuiltInCurrencies` adds any missing bundled money types in memory. Explicit configured values take precedence. The fallback file is `profiles/Xandor_Core/XABanking/currencies.json`.
 
-> Compatibility note: the v0.2.11 Banking source looks for the lowercase path `XACore/currencies.json`, whereas the documented Core v1.3.9 source generates `XACore/Currencies.json`. This typically resolves on case-insensitive hosts; on a case-sensitive filesystem verify the exact lookup and use the Banking fallback with matching definitions if necessary. Do not maintain conflicting values in two registries.
+> **Linux servers:** XA Banking V0.2.11 looks for `XACore/currencies.json`, while XA Core V1.3.9 creates `XACore/Currencies.json`. File names are case-sensitive on most Linux hosts. If the Core file is not found, use the Banking currency file with matching values.
 
 ## Included denominations
 
@@ -68,6 +68,6 @@ The banking package's example registry contains these values:
 
 The included notes/bundles are stackable; face value applies per unit. To use only your explicit definitions, disable `includeBuiltInCurrencies`. Ensure currency classnames exist client/server and avoid loading competing addons defining the same classes.
 
-Deposits use an exact cash-matching algorithm. The source notes that greedy denomination selection may reject some valid combinations; try smaller notes or amounts. Withdrawal also requires sufficient inventory space.
+Deposits require an exact currency amount. Some note combinations may not be accepted; try a smaller amount or different denominations. Make sure you have enough inventory space when withdrawing.
 
 [XA Core currency configuration](Core-Currencies)

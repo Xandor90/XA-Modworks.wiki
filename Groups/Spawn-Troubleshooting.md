@@ -13,4 +13,4 @@ For v2.0.12 bag safety failures, look for `[XASpawn][BAGSAFE212]` in the server 
 
 Keep `backup/Spawns.lastgood.json`; an existing invalid live file may recover from that backup in memory. Do not blindly remove pending staging files or reset persistent cooldowns to troubleshoot.
 
-Test with a normal non-admin player on open ground, a raised floor and near other players or walls. Provide the server and client logs, mod versions and exact reproduction when reporting a problem. The v2.0.12 source was statically checked, not validated in a live DayZ session.
+Test with a normal non-admin player on open ground, a raised floor and near other players or walls. Provide the server and client logs, mod versions and exact reproduction when reporting a problem.

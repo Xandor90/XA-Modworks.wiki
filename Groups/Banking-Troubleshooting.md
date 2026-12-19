@@ -20,4 +20,4 @@ The V0.2.10+ recovery path distinguishes a specific verified initial-account sav
 
 For bug reports, include the exact Core, Groups and Banking versions, both script logs, relevant configuration and a reproducible test case, with private player identifiers removed where appropriate.
 
-The source package describes source-level checks, not complete live engine or crash testing. Test failure and recovery paths on a disposable staging server before updating a valuable in-game economy.
+Test deposits, withdrawals, transfers and account recovery on a test server before updating your live economy.

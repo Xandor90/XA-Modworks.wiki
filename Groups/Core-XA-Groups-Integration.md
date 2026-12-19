@@ -51,7 +51,7 @@ In `Killfeed.json`, use:
 
 Set it to `false` to hide tags. This is a property inside the existing file.
 
-XA Core includes a tag hook, but its standalone implementation returns an empty tag. A compatible Groups build or separate integration addon must override it; the V1.3.9 Core source archive does not contain a separate Groups bridge PBO. Without one, names appear normally and Core still works.
+XA Core includes a tag hook, but its standalone implementation returns an empty tag. A compatible Groups build or separate integration addon must override it; XA Core V1.3.9 does not include a separate Groups bridge PBO. Without one, names appear normally and Core still works.
 
 **Related:** [Graphical Killfeed](Core-Graphical-Killfeed)
 

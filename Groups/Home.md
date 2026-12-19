@@ -17,11 +17,11 @@ Find installation guides, configuration examples and help for both server owners
 | **[XA Banking](Banking-Overview)** | An integrated banking system offering personal and group accounts, ATMs, custom currencies and player-to-player transfers. |
 | **[XA Season Pass](SeasonPass-Overview)** | A seasonal progression system featuring achievements and unlockable rewards. |
 
-*XA Season Pass installation and configuration documentation is still being prepared.*
+*XA Season Pass guide coming soon.*
 
 ## Before you install
 
-- Check the required dependencies for each mod. XA Groups requires Core; the documented Airdrops build uses Core and Groups. Banking also requires Groups and its money addon.
+- Check the required dependencies for each mod. XA Groups requires Core; XA Airdrops requires compatible Core and Groups versions. Banking also requires Groups and its money addon.
 - Keep server and client mod versions compatible.
 - Start the server once to generate the configuration files, then stop it before editing.
 - Back up your existing configuration and player data before updating.

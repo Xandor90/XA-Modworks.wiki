@@ -64,7 +64,7 @@ Module names are written as content inside the shared Modules log, not used as a
 
 ## Notification API V1
 
-Available in the newer notification-enabled Core source. Use `XACore_NotificationAPI`.
+Use `XACore_NotificationAPI` for notifications on supported XA Core versions.
 
 ### Local client notification
 
@@ -113,4 +113,4 @@ static bool ShowGroup(string title, string message = "", int kind = 0, string ic
 
 The standalone Core player class implements `string XAGetKillfeedGroupTag()` with an empty result. A compatible Groups integration can override it to return the verified server-side tag for the player, with Core's `showGroupTags` switch deciding whether to prepend the tag.
 
-Examples here describe the V1.3.9 source interface. Compile against the exact Core release you target and test your integration on a DayZ staging server.
+These API examples use XA Core V1.3.9. Compile and test your integration against the version required by your mod.

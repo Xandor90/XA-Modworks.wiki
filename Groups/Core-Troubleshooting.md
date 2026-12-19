@@ -59,11 +59,9 @@ Enable `showGroupTags` and verify that your installed Groups integration impleme
 
 Please include:
 
-- XA Core version and whether it is Workshop or a source draft.
+- Installed XA Core version.
 - DayZ server/client version, affected optional mods and exact load order.
 - Relevant server RPT/script log and client script log, including the first error.
 - The relevant JSON file with private IDs or sensitive information removed.
 - Steps to reproduce the issue and the expected result.
 - A screenshot for visual/HUD issues where useful.
-
-The current wiki was checked against source code; it does not certify that every combination of mods or every death cause has been tested in a live server.

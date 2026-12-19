@@ -16,7 +16,7 @@ In DayZ scripts the equivalent path is `$profile:Xandor_Core/XACore`.
 | `Killfeed.json` | Graphical death feed and death logging | [Graphical Killfeed](Core-Graphical-Killfeed) |
 | `notifications.json` | Unified notification policy (newer builds) | [Notifications](Core-Notifications) |
 
-There is no general `core.json` in the documented source. Each system has its own file.
+Each XA Core system has its own configuration file. There is no general core.json.
 
 ## Editing JSON
 

@@ -1,13 +1,13 @@
 # XA Spawn — Installation
 
 1. Install XA Spawn on the server and all clients. Use matching builds.
-2. The source distribution contains two addons: `XASpawn.pbo` and `XASleepingBags.pbo`. If building from source, package both with their respective assets and sign them before deployment.
+2. Make sure both `XASpawn.pbo` and `XASleepingBags.pbo` are installed.
 3. Copy the supplied public key into the dedicated server's `keys/` folder.
 4. Add the mod folder to `-mod`, not only `-serverMod`. The client needs the UI and models.
 5. Start the server once, then stop it to edit generated settings.
 6. Add your Steam64 ID to `AdminSteam64` in `Spawns.json`. Restart and press F9 to access the admin menu.
 
-XA Spawn v2.0.12's main addon declares base DayZ requirements rather than XA Groups or XA Core. Its permissions use a separate Steam64 whitelist in the documented build.
+XA Spawn V2.0.12 does not require XA Groups or XA Core. Staff access is managed through its own Steam64 whitelist.
 
 ## Profile folder
 

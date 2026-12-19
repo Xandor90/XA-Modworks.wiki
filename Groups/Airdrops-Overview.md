@@ -2,7 +2,7 @@
 
 Timed aircraft supply drops, custom loot, infected guards, signal flares and optional contaminated events.
 
-**Documentation baseline:** v0.2.26 development guide; use compatible XA Core and XA Groups builds.
+**Documentation version:** XA Airdrops V0.2.26.
 
 - [Installation and configuration](Airdrops-Installation)
 - [General settings](Airdrops-General-Settings)
