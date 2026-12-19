@@ -1,43 +1,29 @@
-# DAYZ XA MODS — Wiki
+# XA MODS
 
-Welcome to the central documentation for the XA Mods collection for DayZ.
+Official documentation for the XA Mods collection for DayZ.
 
-This wiki brings our server setup, player guides, configuration examples and troubleshooting into one place. Choose your mod below or use the sidebar.
+Find installation guides, configuration examples and help for both server owners and players.
 
-## Mods
+> **Setting up for the first time?** Start with [XA Core installation](Core-Installation), then follow the installation guide for the mod you want to use. Check its dependencies before starting your server.
 
-| Mod | What it covers |
+## Browse the mods
+
+| Mod | Description |
 | --- | --- |
-| [XA Core](Core-Overview) | Shared admin permissions, currency registry, logs, graphical killfeed and notifications |
-| [XA Groups](Groups-Overview) | Groups, teams, chat, HUD, map markers, zones and staff tools |
-| [XA Airdrops](Airdrops-Overview) | Scheduled supply drops, custom loot, guards and signal flares |
-| [XA Spawn Select](Spawn-Overview) | Spawn locations, sleeping bags and fast travel |
-| [XA Banking](Banking-Overview) | In-game ATMs, personal/group accounts, currencies and player transfers |
-| [XA Season Pass](SeasonPass-Overview) | Documentation pending source verification |
+| **[XA Core](Core-Overview)** | The foundation of XA Mods, providing centralised permissions, logging, graphical killfeed, notifications and currency management. |
+| **[XA Groups](Groups-Overview)** | A comprehensive group system featuring team management, advanced chat, customisable HUD, map markers, territories and administration tools. |
+| **[XA Airdrops](Airdrops-Overview)** | A dynamic airdrop system with aircraft deliveries, configurable loot, infected encounters, signal flares and contaminated zones. |
+| **[XA Spawn Select](Spawn-Overview)** | A flexible respawn and fast travel system with configurable spawn locations and personal sleeping bags. |
+| **[XA Banking](Banking-Overview)** | An integrated banking system offering personal and group accounts, ATMs, custom currencies and player-to-player transfers. |
+| **[XA Season Pass](SeasonPass-Overview)** | A seasonal progression system featuring achievements and unlockable rewards. |
 
-## Getting started
+*XA Season Pass installation and configuration documentation is still being prepared.*
 
-Install the Core framework first when another XA mod requires it. Groups requires Core; the documented Airdrops build uses Core and Groups, and Banking requires Groups and its money addon. Spawn has its own admin whitelist. The sidebar order is a documentation order, not a universal required server load order.
+## Before you install
 
-- Install the mods you actually use and their required dependencies.
-- Keep client and server versions compatible.
-- Start once to generate the server profiles, stop the server, then make changes.
-- Back up existing files before editing or updating.
-- Check the applicable guide for version-specific settings.
+- Check the required dependencies for each mod. XA Groups requires Core; the documented Airdrops build uses Core and Groups. Banking also requires Groups and its money addon.
+- Keep server and client mod versions compatible.
+- Start the server once to generate the configuration files, then stop it before editing.
+- Back up your existing configuration and player data before updating.
 
-[XA Core installation](Core-Installation) · [XA Groups installation](Groups-Installation-and-Updates) · [XA Airdrops installation](Airdrops-Installation) · [XA Spawn installation](Spawn-Installation) · [XA Banking installation](Banking-Installation)
-
-## Documentation versions
-
-These pages were assembled from the following saved documentation and source packages, rather than assuming every feature is already available in the Workshop release.
-
-| Mod | Baseline used |
-| --- | --- |
-| Core | V1.3.9 source-based wiki (draft notification build) |
-| Groups | V2.1.5 GitHub wiki, with Core V1.3.9 |
-| Airdrops | V0.2.26 setup guide (draft) |
-| Spawn Select | V2.0.12 source (safe-position hotfix) |
-| Banking | V0.2.11 source (ATM configuration example) |
-| Season Pass | Documentation pending verified source |
-
-Always compare settings to the generated files of the exact version installed. The combined wiki does not certify live compatibility between all of these builds.
+See [Documentation versions](Documentation-Versions) for the builds covered by this wiki.
